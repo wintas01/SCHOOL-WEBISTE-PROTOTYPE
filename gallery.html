@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143c9a">
+  <meta name="description" content="Photos and image highlights from Kingsley Ozumba Mbadiwe University.">
+  <title>Photo Gallery | KOMU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script defer src="js/main.js"></script>
+  <script defer src="js/media-gallery.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="svg-sprite" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="KOMU home"><img src="assets/komu-official-logo.jpg" alt="Kingsley Ozumba Mbadiwe University official logo" width="286" height="123"></a>
+      <nav class="main-nav" aria-label="Main navigation" id="main-navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="index.html#about-preview">About Us</a>
+        <a class="nav-link" href="academics.html">Academics</a>
+        <a class="nav-link" href="research.html">Research</a>
+        <div class="media-menu"><button class="media-trigger nav-link active" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="media-options">Media <svg class="icon small"><use href="#i-down"/></svg></button><div class="media-dropdown" id="media-options" role="group" aria-label="Media links"><a href="gallery.html" aria-current="page">Photo Gallery</a><a href="videos.html">Videos</a><a href="news.html">News &amp; Events</a></div></div>
+        <a class="nav-link" href="contact.html">Contact Us</a>
+      </nav>
+      <div class="nav-actions"><a class="button button-primary header-apply" href="index.html#apply">Apply Now</a><button class="icon-button mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation"><svg class="icon hamburger"><use href="#i-menu"/></svg><svg class="icon close-icon"><use href="#i-x"/></svg></button></div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="media-gallery-hero"><div class="container media-gallery-hero-inner"><p class="eyebrow light-eyebrow"><span class="eyebrow-dash"></span> KOMU MEDIA</p><h1>Photo <em>Gallery.</em></h1><p>Images and visual highlights from the university website.</p></div></section>
+    <section class="section-pad media-gallery-section"><div class="container">
+      <p class="media-gallery-notice">Choose a tag to filter photos. Add or change tags in the editable media list in <code>js/media-gallery.js</code>.</p>
+      <div class="media-gallery-filters" id="photo-gallery-filters" role="group" aria-label="Filter photos by tag"></div>
+      <div class="media-gallery-grid" id="photo-gallery" aria-live="polite"></div>
+    </div></section>
+    <dialog class="media-viewer" id="media-viewer" aria-label="Photo viewer">
+      <button class="media-viewer-close" type="button" aria-label="Close viewer">×</button>
+      <button class="media-viewer-arrow media-viewer-previous" type="button" aria-label="Previous image">‹</button>
+      <div class="media-viewer-stage" id="media-viewer-stage"></div>
+      <button class="media-viewer-arrow media-viewer-next" type="button" aria-label="Next image">›</button>
+      <a class="media-viewer-download" id="media-viewer-download" download>Download image</a>
+    </dialog>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>Powered by KOMU ICT DEPT | © 2026</span></div></footer>
+  <a class="back-to-top" href="#top" aria-label="Back to top"><span aria-hidden="true">↑</span></a>
+</body>
+</html>

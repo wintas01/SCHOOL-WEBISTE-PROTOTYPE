@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143c9a">
+  <meta name="description" content="How to order a KOMU academic transcript and preview the transcript request form.">
+  <title>Order Your Transcript | KOMU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script defer src="js/main.js"></script>
+  <script defer src="js/transcript-request.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="container programme-admission-header" id="top">
+    <a class="brand" href="index.html" aria-label="KOMU home"><img src="assets/komu-official-logo.jpg" alt="Kingsley Ozumba Mbadiwe University official logo" width="286" height="123"></a>
+    <a href="index.html#apply">← Back to programmes</a>
+  </header>
+  <main id="main">
+    <section class="admission-page-hero">
+      <div class="container admission-page-hero-inner">
+        <p class="eyebrow light-eyebrow"><span class="eyebrow-dash"></span> STUDENT &amp; ALUMNI SERVICES</p>
+        <h1>How to Order Your <em>Transcript.</em></h1>
+        <p>Order a transcript of your academic record, regardless of your graduation status — current student, recent graduate, previous graduate or non-graduate.</p>
+      </div>
+    </section>
+    <section class="section-pad transcript-section">
+      <div class="container transcript-container">
+        <div class="transcript-prototype-notice transcript-official-information" role="note">
+          <h2>How to Order Your Transcript</h2>
+          <p>Use the form below to order a transcript of your academic record, regardless of your graduation status (current student, recent graduate, previous graduate, or non-graduate).</p>
+          <h3>Important Information Before Ordering</h3>
+          <p>Do not request a transcript until all your marks have been approved. You can verify approval by logging into your student account and checking the "Notification of Results" button in the side menu.</p>
+          <p><strong>Processing Fees:</strong> You will need to pay a processing fee using a debit or credit card when you order your transcript.</p>
+          <p><strong>Processing Time:</strong> Orders are typically processed and mailed within the next 48 business hours following submission.</p>
+          <p><strong>Fees:</strong> NGN15,000 - Transcript of your academic record, regardless of your academic level</p>
+          <p><strong>Please Note:</strong> If it has been over 15 working days (Nigerian addresses) or 45 working days (international addresses) since you placed your order please send us an email with your full name, student number and your order number.</p>
+          <p>If you require expedited shipping, please contact the registrar's office for options and additional fees.</p>
+        </div>
+        <form class="transcript-form" id="transcript-request-form">
+          <fieldset>
+            <legend>Transcript application</legend>
+            <div class="transcript-form-grid">
+              <label>First name <span aria-hidden="true">*</span>
+                <input name="firstName" autocomplete="given-name" placeholder="First name" required>
+              </label>
+              <label>Last name <span aria-hidden="true">*</span>
+                <input name="lastName" autocomplete="family-name" placeholder="Last name" required>
+              </label>
+              <label>Gender <span aria-hidden="true">*</span>
+                <select name="gender" required>
+                  <option value="">Select an option</option>
+                  <option>Male</option>
+                  <option>Female</option>
+                </select>
+              </label>
+              <label>Department <span aria-hidden="true">*</span>
+                <select name="department" id="transcript-department" required>
+                  <option value="">Select an option</option>
+                  <option>ACCOUNTING</option>
+                  <option>ANIMAL &amp; ENVIRONMENTAL BIOLOGY</option>
+                  <option>ARCHITECTURE</option>
+                  <option>BANKING AND FINANCE</option>
+                  <option>BIOCHEMISTRY</option>
+                  <option>BIOLOGY</option>
+                  <option>BUSINESS ADMINISTRATION</option>
+                  <option>CHEMISTRY</option>
+                  <option>COMPUTER SCIENCE</option>
+                  <option>CYBER SECURITY</option>
+                  <option>DEPARTMENT OF GENERAL STUDIES</option>
+                  <option>ECONOMICS</option>
+                  <option>EMPLOYMENT RELATIONS &amp; HUMAN RESOURCE MANAGEMENT</option>
+                  <option>ENGLISH &amp; LITERARY STUDIES</option>
+                  <option>ENTREPRENEURSHIP</option>
+                  <option>ENVIRONMENTAL HEALTH SCIENCE</option>
+                  <option>ESTATE MANAGEMENT</option>
+                  <option>HISTORY &amp; INTERNATIONAL STUDIES</option>
+                  <option>INFORMATION TECHNOLOGY</option>
+                  <option>LAW</option>
+                  <option>LINGUISTICS</option>
+                  <option>MARKETING</option>
+                  <option>MATHEMATICS</option>
+                  <option>MEDICAL LABORATORY SCIENCE</option>
+                  <option>MEDICINE AND SURGERY</option>
+                  <option>MICROBIOLOGY</option>
+                  <option>NURSING SCIENCE</option>
+                  <option>PHILOSOPHY</option>
+                  <option>PHYSICS</option>
+                  <option>PLANT SCIENCE &amp; BIOTECHNOLOGY</option>
+                  <option>POLITICAL SCIENCE</option>
+                  <option>PSYCHOLOGY</option>
+                  <option>PUBLIC HEALTH</option>
+                  <option>SOCIOLOGY</option>
+                  <option>STATISTICS</option>
+                  <option>UNIVERSITY LIBRARY</option>
+                </select>
+              </label>
+              <label>Matriculation number <span aria-hidden="true">*</span>
+                <input name="studentNumber" autocomplete="off" placeholder="Matriculation number" required>
+              </label>
+              <label>Mode of entry <span aria-hidden="true">*</span>
+                <select name="entryMode" id="transcript-entry-mode" required>
+                  <option value="">Select an option</option>
+                  <option>UTME</option>
+                  <option>Direct Entry</option>
+                  <option>JUPEB</option>
+                  <option>IJMB</option>
+                  <option>Continuing Education (ICEP)</option>
+                </select>
+              </label>
+              <label>Academic session of entry <span aria-hidden="true">*</span>
+                <select name="entrySession" required>
+                  <option value="">Select an option</option>
+                  <option>2021/2022</option>
+                  <option>2022/2023</option>
+                  <option>2023/2024</option>
+                  <option>2024/2025</option>
+                  <option>2025/2026</option>
+                  <option>2026/2027</option>
+                  <option>Other session</option>
+                </select>
+              </label>
+              <label>Graduation status <span aria-hidden="true">*</span>
+                <select name="graduationStatus" required>
+                  <option value="">Select an option</option>
+                  <option>Current student</option>
+                  <option>Recent graduate</option>
+                  <option>Previous graduate</option>
+                  <option>Non-graduate</option>
+                </select>
+              </label>
+              <label>Session graduated
+                <select name="graduationSession" required>
+                  <option value="">Select an option</option>
+                  <option>2021/2022</option>
+                  <option>2022/2023</option>
+                  <option>2023/2024</option>
+                  <option>2024/2025</option>
+                  <option>2025/2026</option>
+                  <option>Not graduated</option>
+                  <option>Other session</option>
+                </select>
+              </label>
+              <label>Phone number <span aria-hidden="true">*</span>
+                <input name="phone" type="tel" autocomplete="tel" placeholder="Phone number" required>
+              </label>
+              <label>Email address <span aria-hidden="true">*</span>
+                <input name="email" type="email" autocomplete="email" placeholder="Email address" required>
+              </label>
+              <label>Class of degree <span aria-hidden="true">*</span>
+                <select name="degreeClass" required>
+                  <option value="">Select an option</option>
+                  <option>First Class</option>
+                  <option>Second Class Upper</option>
+                  <option>Second Class Lower</option>
+                  <option>Third Class</option>
+                  <option>Pass</option>
+                  <option>Not applicable / not graduated</option>
+                </select>
+              </label>
+              <label>Purpose of transcript <span aria-hidden="true">*</span>
+                <select name="purpose" required>
+                  <option value="">Select an option</option>
+                  <option>Official</option>
+                  <option>Personal</option>
+                </select>
+              </label>
+              <label>Recipient <span aria-hidden="true">*</span>
+                <input name="recipient" placeholder="Recipient name or institution" required>
+              </label>
+              <label>Delivery address <span aria-hidden="true">*</span>
+                <textarea name="recipientAddress" rows="3" autocomplete="shipping street-address" placeholder="Full recipient address" required></textarea>
+              </label>
+              <label>Delivery destination <span aria-hidden="true">*</span>
+                <select name="deliveryDestination" required>
+                  <option value="">Select an option</option>
+                  <option>Nigerian address</option>
+                  <option>International address</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
+          <div class="transcript-fee-summary"><span>Transcript of your academic record, regardless of your academic level</span><strong>NGN 15,000</strong></div>
+          <p class="transcript-payment-note">The official process requires debit or credit card payment. This prototype does not collect card details or process payments.</p>
+          <button class="button button-primary transcript-submit" type="submit">Proceed to Payment <span aria-hidden="true">→</span></button>
+          <p class="transcript-form-status" id="transcript-form-status" role="status" aria-live="polite"></p>
+          <p class="transcript-form-footnote">Fields marked <span aria-hidden="true">*</span> are required. This website preview does not submit an order or store your details.</p>
+        </form>
+        <p class="transcript-registry-link">For expedited shipping options and additional fees, contact the Registrar’s Office. For order follow-up after the delivery period, include your full name, student number and order number when contacting the university. <a href="contact.html">Contact KOMU</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>Powered by KOMU ICT DEPT | © 2026</span></div></footer>
+  <a class="back-to-top" href="#top" aria-label="Back to top"><span aria-hidden="true">↑</span></a>
+</body>
+</html>
