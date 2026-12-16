@@ -12,8 +12,8 @@
   const count = document.querySelector('#admission-results-count');
   const resultsBody = document.querySelector('#admission-results-body');
   const programmeButtons = Array.from(document.querySelectorAll('.admission-programme'));
-  const recordsLoaded = Array.isArray(window.KOMU_ADMISSION_RECORDS);
-  const records = recordsLoaded ? window.KOMU_ADMISSION_RECORDS : [];
+  const recordsLoaded = Array.isArray(window.CRESTFIELD_ADMISSION_RECORDS);
+  const records = recordsLoaded ? window.CRESTFIELD_ADMISSION_RECORDS : [];
   let searchTimer = 0;
 
   const normalise = value => String(value ?? '').trim().toLocaleLowerCase();
