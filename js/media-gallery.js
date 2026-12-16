@@ -6,28 +6,28 @@
   // Each tag becomes a filter button; use the same spelling to group media.
   const photos = [
     {
-      src: 'assets/komu-campus-building.jpeg',
-      alt: 'Kingsley Ozumba Mbadiwe University campus building',
+      src: 'assets/placeholder-campus.svg',
+      alt: 'Crestfield University campus building',
       tags: ['HM']
     },
     {
-      src: 'assets/vice-chancellor-frances-chukwukere.png.jpeg',
-      alt: 'Professor Frances Ngozi Chukwukere, Vice-Chancellor of KOMU',
+      src: 'assets/placeholder-leader.svg',
+      alt: 'Professor Amelia Hart, Vice-Chancellor of Crestfield',
       tags: ['HM']
     },
     {
-      src: 'assets/vice-chancellor-portrait.jpg',
-      alt: 'Portrait of KOMU Vice-Chancellor Professor Frances Ngozi Chukwukere',
+      src: 'assets/placeholder-portrait.svg',
+      alt: 'Portrait of Crestfield Vice-Chancellor Professor Amelia Hart',
       tags: ['HM']
     },
     {
-      src: 'assets/news-postutme-2026.png',
-      alt: 'KOMU 2026/2027 supplementary Post-UTME and Direct Entry screening notice',
+      src: 'assets/placeholder-news-1.svg',
+      alt: 'Crestfield 2026/2027 supplementary Post-UTME and Direct Entry screening notice',
       tags: ['Programmes']
     },
     {
-      src: 'assets/news-blended-learning.png',
-      alt: 'KOMU students attending a blended-learning lecture',
+      src: 'assets/placeholder-news-2.svg',
+      alt: 'Crestfield students attending a blended-learning lecture',
       tags: ['Programmes']
     }
   ];
@@ -35,9 +35,9 @@
   // Add a record here when a new video is added to assets/.
   const videos = [
     {
-      src: 'assets/komu-hero-original.mp4',
-      poster: 'assets/hero-start-frame.jpg',
-      title: 'KOMU Building Animation',
+      src: 'assets/hero-video.mp4',
+      poster: 'assets/hero-video-poster.jpg',
+      title: 'Crestfield Building Animation',
       tags: ['HM']
     }
   ];

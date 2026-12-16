@@ -76,7 +76,7 @@
   const moreMessage = document.querySelector('#leader-message-more');
 
   if (!faculty || !['faculty', 'dean', 'hod'].includes(role) || (role === 'hod' && !department) || (role !== 'hod' && departmentSlug)) {
-    document.title = 'Faculty Profile Not Found | KOMU';
+    document.title = 'Faculty Profile Not Found | Crestfield';
     page.kicker.textContent = 'PROFILE NOT FOUND';
     page.title.textContent = 'Faculty profile unavailable.';
     page.subtitle.textContent = 'Return to Academics to choose a listed faculty or department.';
@@ -88,7 +88,7 @@
   const isDean = role === 'dean' || isFaculty;
   const roleName = isDean ? 'Dean' : 'Head of Department';
   const subject = isDean ? faculty.name : department;
-  document.title = isFaculty ? `${faculty.name} Leadership | KOMU` : `${roleName} | ${subject} | KOMU`;
+  document.title = isFaculty ? `${faculty.name} Leadership | Crestfield` : `${roleName} | ${subject} | Crestfield`;
   page.kicker.textContent = isFaculty ? 'FACULTY LEADERSHIP' : isDean ? 'WELCOME FROM THE DEAN' : 'DEPARTMENT LEADERSHIP';
   page.title.innerHTML = isDean ? 'Welcome to <em>' + faculty.name + '.</em>' : 'Welcome to <em>' + department + '.</em>';
   page.subtitle.textContent = isFaculty
@@ -153,7 +153,7 @@
   }
 
   if (role === 'hod') {
-    const guidance = window.KOMU_PROGRAMME_GUIDANCE;
+    const guidance = window.CRESTFIELD_PROGRAMME_GUIDANCE;
     const programme = guidance?.departments[slugify(department)];
     const overviewTitle = document.querySelector('#programme-overview-title');
     const overviewCopy = document.querySelector('#programme-overview-copy');
@@ -176,17 +176,17 @@
     const sourceList = document.querySelector('#admission-source-list');
     const contentStatus = document.querySelector('#programme-content-status');
     if (overviewTitle) overviewTitle.textContent = `${department} Programme Overview`;
-    if (overviewCopy) overviewCopy.textContent = `This is a general introduction to ${department}, not an official KOMU course description or approved curriculum. Ask the department for its current programme specification, course structure and learning outcomes.`;
+    if (overviewCopy) overviewCopy.textContent = `This is a general introduction to ${department}, not an official Crestfield course description or approved curriculum. Ask the department for its current programme specification, course structure and learning outcomes.`;
     if (facultySnapshot) facultySnapshot.textContent = faculty.name.replace(/^Faculty of\s+/i, '');
     if (departmentSnapshot) departmentSnapshot.textContent = department;
     if (transcriptLink) transcriptLink.href = `transcript-request.html?programme=${encodeURIComponent(department)}`;
-    if (degreeSnapshot) degreeSnapshot.textContent = 'Programme award / duration: confirm with KOMU';
-    if (studyModeSnapshot) studyModeSnapshot.textContent = 'Confirm with KOMU';
+    if (degreeSnapshot) degreeSnapshot.textContent = 'Programme award / duration: confirm with Crestfield';
+    if (studyModeSnapshot) studyModeSnapshot.textContent = 'Confirm with Crestfield';
     if (entryRoutesSnapshot) entryRoutesSnapshot.textContent = 'UTME / Direct Entry (subject to current notice)';
     if (curriculumSnapshot) curriculumSnapshot.textContent = 'Request approved curriculum from department';
     if (sessionSnapshot) sessionSnapshot.textContent = '2026/2027 notices; confirm current status';
     if (notice && guidance) notice.textContent = `Admission information checked ${guidance.checkedOn}. The main 2026/2027 screening deadline in the cited notice has passed. Supplementary notice has no closing date stated; verify the live application portal before applying or paying.`;
-    if (guideIntro) guideIntro.textContent = 'Use these published KOMU notices as a starting point only. Admission rules can change by session; check the live form and the JAMB brochure for the selected course before applying.';
+    if (guideIntro) guideIntro.textContent = 'Use these published Crestfield notices as a starting point only. Admission rules can change by session; check the live form and the JAMB brochure for the selected course before applying.';
 
     const addListItems = (list, entries) => {
       if (!list || !Array.isArray(entries)) return;
@@ -213,7 +213,7 @@
       addListItems(careers, programme.careers);
       const careerSourceNote = document.createElement('p');
       careerSourceNote.className = 'programme-sample-caption';
-      careerSourceNote.textContent = 'Career directions are illustrative possibilities, not KOMU graduate-outcome data; professional roles may require further study, registration or licensure.';
+      careerSourceNote.textContent = 'Career directions are illustrative possibilities, not Crestfield graduate-outcome data; professional roles may require further study, registration or licensure.';
       if (careers?.parentElement) careers.parentElement.append(careerSourceNote);
       if (programme.careerSource) addSource('Occupational profile reference', programme.careerSource, 'general career information; not a Nigerian licensing or employment guarantee');
     } else if (contentStatus) {
@@ -221,40 +221,40 @@
     }
 
     const score = ['law', 'nursing-science', 'medicine-and-surgery'].includes(slugify(department))
-      ? 'No programme-specific score is clearly assigned in KOMU’s detailed 2026/2027 notice.'
+      ? 'No programme-specific score is clearly assigned in Crestfield’s detailed 2026/2027 notice.'
       : slugify(department) === 'medical-laboratory-science'
         ? '200 minimum in the detailed 2026/2027 main-screening notice.'
         : '150 minimum in the detailed 2026/2027 main-screening notice.';
     const firstChoice = ['law', 'nursing-science', 'medicine-and-surgery', 'medical-laboratory-science'].includes(slugify(department));
     addListItems(utmeSubjects, [
-      `KOMU published score note: ${score}`,
-      ...(firstChoice ? ['The detailed main-screening notice restricted this programme to candidates who chose KOMU as first choice.'] : []),
+      `Crestfield published score note: ${score}`,
+      ...(firstChoice ? ['The detailed main-screening notice restricted this programme to candidates who chose Crestfield as first choice.'] : []),
       'The notice does not give this programme’s UTME subject combination. Check the current JAMB IBASS course entry; do not rely on a generic course combination.'
     ]);
     addListItems(olevelRequirements, [
-      'KOMU says screening uses verified JAMB scores and uploaded WAEC, NECO, GCE or NABTEB results on JAMB CAPS.',
-      'The notice does not list the required O’Level subjects or credit grades for this programme. Confirm the exact five-subject combination with JAMB IBASS and KOMU before applying.'
+      'Crestfield says screening uses verified JAMB scores and uploaded WAEC, NECO, GCE or NABTEB results on JAMB CAPS.',
+      'The notice does not list the required O’Level subjects or credit grades for this programme. Confirm the exact five-subject combination with JAMB IBASS and Crestfield before applying.'
     ]);
     addListItems(directEntry, [
-      'The detailed 2026/2027 KOMU notice states a relevant OND, HND, first degree or A-Level qualification, plus five relevant O’Level credits at no more than two sittings.',
-      'It does not specify the accepted qualification grade or programme-specific Direct Entry subject/credit combination. Confirm these with KOMU for the active session.'
+      'The detailed 2026/2027 Crestfield notice states a relevant OND, HND, first degree or A-Level qualification, plus five relevant O’Level credits at no more than two sittings.',
+      'It does not specify the accepted qualification grade or programme-specific Direct Entry subject/credit combination. Confirm these with Crestfield for the active session.'
     ]);
     addListItems(guideNotes, [
       'The detailed Post-UTME/Direct Entry notice ran 1 June–31 July 2026; that application window has passed.',
-      'KOMU’s supplementary notice says registration commenced 1 September 2026 and invites eligible UTME and Direct Entry candidates. No closing date or programme-by-programme score table was shown in that notice.',
-      'The supplementary notice describes 150 as the general UTME minimum and says candidates who did not originally choose KOMU must change institution on JAMB. Confirm course-specific eligibility and current application status in the live form.',
+      'Crestfield’s supplementary notice says registration commenced 1 September 2026 and invites eligible UTME and Direct Entry candidates. No closing date or programme-by-programme score table was shown in that notice.',
+      'The supplementary notice describes 150 as the general UTME minimum and says candidates who did not originally choose Crestfield must change institution on JAMB. Confirm course-specific eligibility and current application status in the live form.',
       'The main notice lists a ₦2,000 non-refundable screening processing fee for that past main-screening exercise. Confirm any current supplementary fee on the official form before payment.'
     ]);
     if (objectives) {
-      objectives.textContent = 'KOMU has not published programme-specific objectives in the admissions notices cited here. Request the approved programme specification from the department.';
+      objectives.textContent = 'Crestfield has not published programme-specific objectives in the admissions notices cited here. Request the approved programme specification from the department.';
     }
     if (contentStatus) contentStatus.textContent = 'Programme-specific objectives, award title, duration, study mode, course list and curriculum were not stated in the cited admission notice; verify them with the department.';
     if (guidance) {
-      addSource('KOMU 2026/2027 Post-UTME & Direct Entry notice', guidance.sources.komuScreening, 'main-screening requirements; its stated application period has passed');
-      addSource('KOMU supplementary screening notice', guidance.sources.komuSupplementary, 'announced registration from 1 September 2026; no closing date shown');
-      addSource('KOMU supplementary application form', guidance.sources.supplementaryForm, 'check live availability and current instructions');
+      addSource('Crestfield 2026/2027 Post-UTME & Direct Entry notice', guidance.sources.uniScreening, 'main-screening requirements; its stated application period has passed');
+      addSource('Crestfield supplementary screening notice', guidance.sources.uniSupplementary, 'announced registration from 1 September 2026; no closing date shown');
+      addSource('Crestfield supplementary application form', guidance.sources.supplementaryForm, 'check live availability and current instructions');
       addSource('JAMB IBASS — Brochure by Programme', guidance.sources.jambProgrammeBrochure, 'check course-specific UTME and O’Level subject requirements');
-      addSource('JAMB IBASS — Brochure by Institution', guidance.sources.jambInstitutionBrochure, 'check KOMU’s current programme listing and conditions');
+      addSource('JAMB IBASS — Brochure by Institution', guidance.sources.jambInstitutionBrochure, 'check Crestfield’s current programme listing and conditions');
     }
   }
 })();

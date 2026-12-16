@@ -1,9 +1,9 @@
-window.KOMU_PROGRAMME_GUIDANCE = {
+window.CRESTFIELD_PROGRAMME_GUIDANCE = {
   checkedOn: '2026-10-12',
   sources: {
-    komuScreening: 'https://komu.edu.ng/admissions/programs/undergraduate/instructions',
-    komuSupplementary: 'https://komu.edu.ng/',
-    supplementaryForm: 'https://komu.edu.ng/forms/supplementary-form',
+    uniScreening: '#',
+    uniSupplementary: '#',
+    supplementaryForm: '#',
     jambProgrammeBrochure: 'https://ibass.jamb.gov.ng/brochure-by-programme',
     jambInstitutionBrochure: 'https://ibass.jamb.gov.ng/brochure-by-institution'
   },

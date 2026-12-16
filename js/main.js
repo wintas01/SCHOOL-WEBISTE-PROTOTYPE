@@ -1,4 +1,4 @@
-/* KOMU front-end prototype. Zero JS dependencies, editable, no tracking. */
+/* Crestfield front-end prototype. Zero JS dependencies, editable, no tracking. */
 (() => {
   'use strict';
   const $ = (selector, root = document) => root.querySelector(selector);
