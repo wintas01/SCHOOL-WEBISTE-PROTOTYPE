@@ -35,8 +35,8 @@
   // Add a record here when a new video is added to assets/.
   const videos = [
     {
-      src: 'assets/hero-placeholder.mp4',
-      poster: 'assets/placeholder-hero-start.svg',
+      src: 'assets/hero-video.mp4',
+      poster: 'assets/hero-video-poster.jpg',
       title: 'Crestfield Building Animation',
       tags: ['HM']
     }
